@@ -1,0 +1,18 @@
+{
+  "protocol": "cpu-v1-pilot-1",
+  "task": "8-class acted emotion on RAVDESS speech (PROXY task; not presentation quality)",
+  "seed": 20261215,
+  "test_actors_per_sex": 3,
+  "outer_folds": 6,
+  "inner_folds": 5,
+  "primary_metric": "macro_f1",
+  "bootstrap": 2000,
+  "C_grid_lr": [0.0001, 0.001, 0.01, 0.1],
+  "C_grid_svm": [0.1, 1.0, 10.0, 100.0],
+  "sample_rate": 16000,
+  "threads": [1, 2, 4],
+  "sources": {
+    "audio": {"record": "zenodo 1188976", "file": "Audio_Speech_Actors_01-24.zip", "md5": "bc696df654c87fed845eb13823edef8a"},
+    "face": {"record": "zenodo 3255102", "file": "FacialTracking_Actors_01-24.zip", "md5": "5753bbc64a9a790f8a8d3e03cba526ee"}
+  }
+}

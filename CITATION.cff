@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "PresenQ-CPU: audio-visual emotion recognition under noise on a CPU"
+abstract: "Code, protocols, saved predictions and tests of a study that compares handcrafted and frozen wav2vec 2.0 speech features, each joined with facial features, under recorded background noise. All computation runs on a CPU."
+version: 1.0.0
+authors:
+  - family-names: Mazumdar
+    given-names: Soumya
+    orcid: "https://orcid.org/0009-0006-3521-9557"
+    affiliation: "Department of Computer Science and Business Systems, Gargi Memorial Institute of Technology, Kolkata, West Bengal, India"
+license: MIT
+keywords:
+  - audio-visual emotion recognition
+  - multimodal fusion
+  - noise robustness
+  - wav2vec 2.0
+  - CPU inference
+  - reproducible research
+references:
+  - type: unpublished
+    title: "When Does Audio-Visual Fusion Pay Off Under Noise? Emotion Recognition on a CPU"
+    authors:
+      - family-names: Mazumdar
+        given-names: Soumya
+        orcid: "https://orcid.org/0009-0006-3521-9557"
+    year: 2026
+    notes: "Manuscript prepared for submission to the 2027 IEEE International Conference on Signal, Power and Computing Systems (SPeCS 2027). Not reviewed or accepted."

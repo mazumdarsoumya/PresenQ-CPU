@@ -1,0 +1,8 @@
+{
+  "protocol": "cpu-v1-noise-combined-1",
+  "seed": 20261226,
+  "demand": {"record": "zenodo 1227121", "licence": "CC BY 4.0", "channel": "ch01.wav",
+             "md5": {"DLIVING": "46741384d9e434a0bd8b3ec1830b6052", "PRESTO": "b98d2e6854eeebb397f29a8ad7457092", "PSTATION": "d7448009f6c2aeb6ba570375df1750a3"}},
+  "test_noise": ["DLIVING", "PRESTO", "PSTATION"],
+  "test_snr_db": [20, 10, 0]
+}

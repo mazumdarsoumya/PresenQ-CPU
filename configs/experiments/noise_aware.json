@@ -1,0 +1,37 @@
+{
+  "protocol": "cpu-v1-noise-aware-1",
+  "seed": 20261225,
+  "demand": {
+    "record": "zenodo 1227121",
+    "licence": "CC BY 4.0",
+    "channel": "ch01.wav",
+    "md5": {
+      "DKITCHEN": "7ffbf52d7f4699f96927846103dc8788",
+      "OHALLWAY": "fe918bbb0e63e73d09ba7f4843ef33f1",
+      "OMEETING": "62f7cfe7fe6d30b7d8a215fe37c2dfd2",
+      "PCAFETER": "99927d148128254141a9417d051510bb",
+      "OOFFICE": "7b61cc2d182d5a654cb9c3101ddd4041"
+    }
+  },
+  "train_noise": [
+    "white",
+    "DKITCHEN",
+    "OHALLWAY"
+  ],
+  "train_snr_db": [
+    25,
+    15,
+    5
+  ],
+  "test_noise": [
+    "OMEETING",
+    "PCAFETER",
+    "OOFFICE"
+  ],
+  "test_snr_db": [
+    20,
+    10,
+    0
+  ],
+  "reverb_t60_s": 0.6
+}

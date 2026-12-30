@@ -1,0 +1,28 @@
+{
+  "protocol": "cpu-v1-sealed-1",
+  "plan": "research/SEALED_TEST_PLAN.md",
+  "noise_seed": 20270101,
+  "noise_places": [
+    "OMEETING",
+    "PCAFETER",
+    "OOFFICE",
+    "DLIVING",
+    "PRESTO",
+    "PSTATION"
+  ],
+  "snr_db": [
+    20,
+    10,
+    0
+  ],
+  "alpha_one_sided": 0.05,
+  "rehearsal_seed": 20270102,
+  "md5": {
+    "2": "a6f40d413b2e6ef25b3a595099e59abb",
+    "7": "bdd29bfe082f80361ec6b589845c283d",
+    "13": "c5f2fd4fd77941636947620368c612b5",
+    "14": "466d31f4cce92a14b1f4ee884bbdf7d7",
+    "18": "fef2131ac361da182c0cb85f3d8e8a6c",
+    "21": "d810cf2ff6863ef91306fc7a16d74fbb"
+  }
+}

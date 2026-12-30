@@ -1,0 +1,70 @@
+{
+  "protocol": "cpu-v1-pipeline-1",
+  "task": "8-class acted emotion on RAVDESS speech (PROXY task; not presentation quality)",
+  "seed": 20261215,
+  "test_actors_per_sex": 3,
+  "outer_folds": 6,
+  "inner_folds": 5,
+  "primary_metric": "macro_f1",
+  "bootstrap": 2000,
+  "C_grid_lr": [
+    0.0001,
+    0.001,
+    0.01,
+    0.1
+  ],
+  "C_grid_svm": [
+    0.1,
+    1.0,
+    10.0,
+    100.0
+  ],
+  "sample_rate": 16000,
+  "threads": [
+    1,
+    2,
+    4
+  ],
+  "ablate": [
+    "mfcc_",
+    "pros_",
+    "bs_",
+    "pose_",
+    "gaze_",
+    "temporal"
+  ],
+  "input_width": 640,
+  "strides": [
+    1,
+    4
+  ],
+  "snr_db": [
+    20,
+    10,
+    0
+  ],
+  "landmarker_sha256": "64184e229b263107bc2b804c6625db1341ff2bb731874b0bcc2fe6544e0bc9ff",
+  "sources": {
+    "video_record": "zenodo 1188976",
+    "md5": {
+      "1": "3c8ececaf392b4a9b11b32271f4f6d01",
+      "3": "68fa240ddd8a3cc410c64efe5fb2b0e4",
+      "4": "013eed832af1f7e97082aae398a00dbe",
+      "5": "b00e17d61374ef6ba86fef35d50a20fb",
+      "6": "3c42877921cc08cfb5c841a0f2cb94a7",
+      "8": "bed5f43d9c18e177e34d4bc1ed9b6d77",
+      "9": "775da349c50bf915a1bbcb37379bd092",
+      "10": "70199d1c6902f76e17df308d5c41fa01",
+      "11": "824504aa41a8fd575e5459d5701dd378",
+      "12": "2a1f0ddc0ca207beedee6ce2ea863ad7",
+      "15": "4b3b9bc8473e86f884630f2506684887",
+      "16": "a63c54570ebbe6bd616d0dced5630f7e",
+      "17": "8b7ae3e5a85d2874ac8e1195e722e047",
+      "19": "abb97d97d8c4e88c866cee1cea9d06d6",
+      "20": "5ddfb22770093bafebdefe8faa449f48",
+      "22": "fee55f72c9871401f23d4b167de3217d",
+      "23": "b31e8c8904e66102e7a951694db752d6",
+      "24": "eef90e806c9179bc5b4b098d03647ae3"
+    }
+  }
+}

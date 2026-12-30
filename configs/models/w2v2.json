@@ -1,0 +1,5 @@
+{
+  "protocol": "cpu-v1-w2v2-1",
+  "model": {"record": "zenodo 6221127", "licence": "CC BY-NC-SA 4.0", "zip_md5": "76fef8c090addd7fcee60c64e9536ced", "onnx_sha256": "9b6e449686c0db86f5c607b8c9fa1d87468c27198a1f0a20280c4e258239763d"},
+  "C_grid_wide": [0.0001, 0.001, 0.01, 0.1, 1.0, 10.0]
+}

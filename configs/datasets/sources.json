@@ -1,0 +1,182 @@
+{
+  "landmarker": {
+    "what": "MediaPipe face landmarker (float16 task file)",
+    "licence": "Apache 2.0 according to its publisher, to be confirmed by the user",
+    "files": [
+      {
+        "url": "https://storage.googleapis.com/mediapipe-models/face_landmarker/face_landmarker/float16/1/face_landmarker.task",
+        "path": "models/face_landmarker.task",
+        "sha256": "64184e229b263107bc2b804c6625db1341ff2bb731874b0bcc2fe6544e0bc9ff"
+      }
+    ]
+  },
+  "wav2vec": {
+    "what": "wav2vec 2.0 of Wagner et al., ONNX export, version 1.1.0 (610 MB, 661 MB unpacked)",
+    "licence": "CC BY-NC-SA 4.0",
+    "unpack": {
+      "member": "model.onnx",
+      "path": "models/wav2vec2.onnx",
+      "sha256": "9b6e449686c0db86f5c607b8c9fa1d87468c27198a1f0a20280c4e258239763d"
+    },
+    "files": [
+      {
+        "url": "https://zenodo.org/api/records/6221127/files/w2v2-L-robust-12.6bc4a7fd-1.1.0.zip/content",
+        "path": "models/w2v2-L-robust-12.6bc4a7fd-1.1.0.zip",
+        "md5": "76fef8c090addd7fcee60c64e9536ced"
+      }
+    ]
+  },
+  "demand": {
+    "what": "DEMAND noise, eight places at 16 kHz (778 MB)",
+    "licence": "CC BY 4.0",
+    "files": [
+      {
+        "url": "https://zenodo.org/api/records/1227121/files/DKITCHEN_16k.zip/content",
+        "path": "demand/DKITCHEN_16k.zip",
+        "md5": "7ffbf52d7f4699f96927846103dc8788"
+      },
+      {
+        "url": "https://zenodo.org/api/records/1227121/files/OHALLWAY_16k.zip/content",
+        "path": "demand/OHALLWAY_16k.zip",
+        "md5": "fe918bbb0e63e73d09ba7f4843ef33f1"
+      },
+      {
+        "url": "https://zenodo.org/api/records/1227121/files/OMEETING_16k.zip/content",
+        "path": "demand/OMEETING_16k.zip",
+        "md5": "62f7cfe7fe6d30b7d8a215fe37c2dfd2"
+      },
+      {
+        "url": "https://zenodo.org/api/records/1227121/files/PCAFETER_16k.zip/content",
+        "path": "demand/PCAFETER_16k.zip",
+        "md5": "99927d148128254141a9417d051510bb"
+      },
+      {
+        "url": "https://zenodo.org/api/records/1227121/files/OOFFICE_16k.zip/content",
+        "path": "demand/OOFFICE_16k.zip",
+        "md5": "7b61cc2d182d5a654cb9c3101ddd4041"
+      },
+      {
+        "url": "https://zenodo.org/api/records/1227121/files/DLIVING_16k.zip/content",
+        "path": "demand/DLIVING_16k.zip",
+        "md5": "46741384d9e434a0bd8b3ec1830b6052"
+      },
+      {
+        "url": "https://zenodo.org/api/records/1227121/files/PRESTO_16k.zip/content",
+        "path": "demand/PRESTO_16k.zip",
+        "md5": "b98d2e6854eeebb397f29a8ad7457092"
+      },
+      {
+        "url": "https://zenodo.org/api/records/1227121/files/PSTATION_16k.zip/content",
+        "path": "demand/PSTATION_16k.zip",
+        "md5": "d7448009f6c2aeb6ba570375df1750a3"
+      }
+    ]
+  },
+  "speech": {
+    "what": "Speech Commands test set v0.02 (113 MB)",
+    "licence": "CC BY 4.0",
+    "files": [
+      {
+        "url": "https://storage.googleapis.com/download.tensorflow.org/data/speech_commands_test_set_v0.02.tar.gz",
+        "path": "speech_commands/speech_commands_test_set_v0.02.tar.gz",
+        "sha256": "cc2a00c1147c2254e9be3fa0f779d8c17421dc349b86366567a8edfa9acd51df"
+      }
+    ]
+  },
+  "ravdess": {
+    "what": "RAVDESS speech videos of the 18 development actors (about 10 GB). The six held-out actors are not listed and are refused by every program",
+    "licence": "CC BY-NC-SA 4.0",
+    "files": [
+      {
+        "url": "https://zenodo.org/api/records/1188976/files/Video_Speech_Actor_01.zip/content",
+        "path": "ravdess/archives/Video_Speech_Actor_01.zip",
+        "md5": "3c8ececaf392b4a9b11b32271f4f6d01"
+      },
+      {
+        "url": "https://zenodo.org/api/records/1188976/files/Video_Speech_Actor_03.zip/content",
+        "path": "ravdess/archives/Video_Speech_Actor_03.zip",
+        "md5": "68fa240ddd8a3cc410c64efe5fb2b0e4"
+      },
+      {
+        "url": "https://zenodo.org/api/records/1188976/files/Video_Speech_Actor_04.zip/content",
+        "path": "ravdess/archives/Video_Speech_Actor_04.zip",
+        "md5": "013eed832af1f7e97082aae398a00dbe"
+      },
+      {
+        "url": "https://zenodo.org/api/records/1188976/files/Video_Speech_Actor_05.zip/content",
+        "path": "ravdess/archives/Video_Speech_Actor_05.zip",
+        "md5": "b00e17d61374ef6ba86fef35d50a20fb"
+      },
+      {
+        "url": "https://zenodo.org/api/records/1188976/files/Video_Speech_Actor_06.zip/content",
+        "path": "ravdess/archives/Video_Speech_Actor_06.zip",
+        "md5": "3c42877921cc08cfb5c841a0f2cb94a7"
+      },
+      {
+        "url": "https://zenodo.org/api/records/1188976/files/Video_Speech_Actor_08.zip/content",
+        "path": "ravdess/archives/Video_Speech_Actor_08.zip",
+        "md5": "bed5f43d9c18e177e34d4bc1ed9b6d77"
+      },
+      {
+        "url": "https://zenodo.org/api/records/1188976/files/Video_Speech_Actor_09.zip/content",
+        "path": "ravdess/archives/Video_Speech_Actor_09.zip",
+        "md5": "775da349c50bf915a1bbcb37379bd092"
+      },
+      {
+        "url": "https://zenodo.org/api/records/1188976/files/Video_Speech_Actor_10.zip/content",
+        "path": "ravdess/archives/Video_Speech_Actor_10.zip",
+        "md5": "70199d1c6902f76e17df308d5c41fa01"
+      },
+      {
+        "url": "https://zenodo.org/api/records/1188976/files/Video_Speech_Actor_11.zip/content",
+        "path": "ravdess/archives/Video_Speech_Actor_11.zip",
+        "md5": "824504aa41a8fd575e5459d5701dd378"
+      },
+      {
+        "url": "https://zenodo.org/api/records/1188976/files/Video_Speech_Actor_12.zip/content",
+        "path": "ravdess/archives/Video_Speech_Actor_12.zip",
+        "md5": "2a1f0ddc0ca207beedee6ce2ea863ad7"
+      },
+      {
+        "url": "https://zenodo.org/api/records/1188976/files/Video_Speech_Actor_15.zip/content",
+        "path": "ravdess/archives/Video_Speech_Actor_15.zip",
+        "md5": "4b3b9bc8473e86f884630f2506684887"
+      },
+      {
+        "url": "https://zenodo.org/api/records/1188976/files/Video_Speech_Actor_16.zip/content",
+        "path": "ravdess/archives/Video_Speech_Actor_16.zip",
+        "md5": "a63c54570ebbe6bd616d0dced5630f7e"
+      },
+      {
+        "url": "https://zenodo.org/api/records/1188976/files/Video_Speech_Actor_17.zip/content",
+        "path": "ravdess/archives/Video_Speech_Actor_17.zip",
+        "md5": "8b7ae3e5a85d2874ac8e1195e722e047"
+      },
+      {
+        "url": "https://zenodo.org/api/records/1188976/files/Video_Speech_Actor_19.zip/content",
+        "path": "ravdess/archives/Video_Speech_Actor_19.zip",
+        "md5": "abb97d97d8c4e88c866cee1cea9d06d6"
+      },
+      {
+        "url": "https://zenodo.org/api/records/1188976/files/Video_Speech_Actor_20.zip/content",
+        "path": "ravdess/archives/Video_Speech_Actor_20.zip",
+        "md5": "5ddfb22770093bafebdefe8faa449f48"
+      },
+      {
+        "url": "https://zenodo.org/api/records/1188976/files/Video_Speech_Actor_22.zip/content",
+        "path": "ravdess/archives/Video_Speech_Actor_22.zip",
+        "md5": "fee55f72c9871401f23d4b167de3217d"
+      },
+      {
+        "url": "https://zenodo.org/api/records/1188976/files/Video_Speech_Actor_23.zip/content",
+        "path": "ravdess/archives/Video_Speech_Actor_23.zip",
+        "md5": "b31e8c8904e66102e7a951694db752d6"
+      },
+      {
+        "url": "https://zenodo.org/api/records/1188976/files/Video_Speech_Actor_24.zip/content",
+        "path": "ravdess/archives/Video_Speech_Actor_24.zip",
+        "md5": "eef90e806c9179bc5b4b098d03647ae3"
+      }
+    ]
+  }
+}
