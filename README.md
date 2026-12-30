@@ -11,7 +11,6 @@ When Does Audio-Visual Fusion Pay Off Under Noise? Emotion Recognition on a CPU
 ![Code licence MIT](https://img.shields.io/badge/code%20licence-MIT-555555)
 ![Target venue IEEE SPeCS 2027](https://img.shields.io/badge/target%20venue-IEEE%20SPeCS%202027-00629B)
 
-Status: manuscript prepared for submission to the 2027 IEEE International Conference on Signal, Power and Computing Systems (SPeCS 2027), NIT Silchar, track Signal Processing and Computer Vision. It has not been reviewed or accepted.
 
 ## Overview
 
